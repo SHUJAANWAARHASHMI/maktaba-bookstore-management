@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مکتبہ اسٹاک مینجمنٹ | Maktabah Stock Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo-area">
+        <div class="logo-icon">📚</div>
+        <div>
+          <h1 class="logo-title">مکتبہ اسٹاک مینجمنٹ</h1>
+          <p class="logo-subtitle">Maktabah Stock Management System</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <button class="nav-btn active" data-view="dashboard" onclick="showView('dashboard')">
+          <span class="nav-icon">📊</span> ڈیش بورڈ
+        </button>
+        <button class="nav-btn" data-view="stock" onclick="showView('stock')">
+          <span class="nav-icon">📦</span> اسٹاک
+        </button>
+        <button class="nav-btn" data-view="search" onclick="showView('search')">
+          <span class="nav-icon">🔍</span> تلاش
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- Dashboard View -->
+    <div id="view-dashboard" class="view active">
+      <div class="stats-grid">
+        <div class="stat-card stat-primary">
+          <div class="stat-icon">📦</div>
+          <div class="stat-info">
+            <div class="stat-value" id="stat-total-entries">0</div>
+            <div class="stat-label">اسٹاک انٹریز</div>
+          </div>
+        </div>
+        <div class="stat-card stat-success">
+          <div class="stat-icon">📖</div>
+          <div class="stat-info">
+            <div class="stat-value" id="stat-total-titles">0</div>
+            <div class="stat-label">کتابوں کے عنوانات</div>
+          </div>
+        </div>
+        <div class="stat-card stat-info">
+          <div class="stat-icon">📚</div>
+          <div class="stat-info">
+            <div class="stat-value" id="stat-total-books">0</div>
+            <div class="stat-label">کل کتابیں</div>
+          </div>
+        </div>
+        <div class="stat-card stat-warning">
+          <div class="stat-icon">💰</div>
+          <div class="stat-info">
+            <div class="stat-value" id="stat-total-value">0</div>
+            <div class="stat-label">کل قیمت (روپے)</div>
+          </div>
+        </div>
+        <div class="stat-card stat-free">
+          <div class="stat-icon">🎁</div>
+          <div class="stat-info">
+            <div class="stat-value" id="stat-free-books">0</div>
+            <div class="stat-label">مفت کتابیں</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <h2>اسٹاک انٹریز کی فہرست</h2>
+      </div>
+      <div id="entries-list" class="entries-list"></div>
+    </div>
+
+    <!-- Stock Detail View -->
+    <div id="view-stock" class="view">
+      <div id="stock-content"></div>
+    </div>
+
+    <!-- Search View -->
+    <div id="view-search" class="view">
+      <div class="search-container">
+        <h2>کتاب تلاش کریں</h2>
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="کتاب کا نام درج کریں..." oninput="searchBooks()">
+          <button class="btn btn-primary" onclick="searchBooks()">🔍 تلاش</button>
+        </div>
+        <div id="search-results" class="table-wrapper"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal for book details / edit -->
+  <div id="modal-overlay" class="modal-overlay" onclick="closeModal()">
+    <div class="modal" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 id="modal-title">کتاب کی تفصیلات</h3>
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>مکتبہ اسٹاک مینجمنٹ سسٹم &copy; 2026 | Quran Institute Johar CMP</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

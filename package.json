@@ -1,0 +1,14 @@
+{
+  "name": "maktabah-bookstore-management",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["maktabah", "bookstore", "stock", "quran", "islamic"],
+  "author": "SHUJAANWAAR HASHMI",
+  "license": "ISC",
+  "description": "Maktabah Bookstore Stock Management System for Quran Institute"
+}

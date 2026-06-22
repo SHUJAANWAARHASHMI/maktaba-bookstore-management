@@ -1,0 +1,1147 @@
+{
+  "stockEntries": [
+    {
+      "id": 1,
+      "entry_date": "2026-06-15",
+      "location": "QURAN INSTITUTE JOHAR CMP",
+      "notes": "MAKTABAH STOCK - Complete inventory as of 15th June 2026",
+      "total_items": 1778,
+      "total_amount": 236096,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "serial_no": 1,
+      "title": "ریاض الصالحین",
+      "rate": 750,
+      "quantity": 26,
+      "purchase_price": 19500,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "serial_no": 2,
+      "title": "قرآن فہمی",
+      "rate": 240,
+      "quantity": 88,
+      "purchase_price": 21120,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "serial_no": 3,
+      "title": "نماز اور مسنون دعائیں",
+      "rate": 270,
+      "quantity": 20,
+      "purchase_price": 5400,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "serial_no": 4,
+      "title": "عقائد اور بنیادی دینی تصورات",
+      "rate": 132,
+      "quantity": 3,
+      "purchase_price": 396,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "serial_no": 5,
+      "title": "قواعد تجوید",
+      "rate": 48,
+      "quantity": 67,
+      "purchase_price": 3216,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "serial_no": 6,
+      "title": "الرحیق المختوم",
+      "rate": 693,
+      "quantity": 45,
+      "purchase_price": 31185,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "serial_no": 7,
+      "title": "آسان نماز",
+      "rate": 50,
+      "quantity": 30,
+      "purchase_price": 1500,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "serial_no": 8,
+      "title": "آسان عربی گرامر",
+      "rate": 780,
+      "quantity": 14,
+      "purchase_price": 10920,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "serial_no": 9,
+      "title": "اقراء قاعدہ",
+      "rate": 80,
+      "quantity": 63,
+      "purchase_price": 5040,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "serial_no": 10,
+      "title": "عم پارہ",
+      "rate": 100,
+      "quantity": 89,
+      "purchase_price": 8900,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "serial_no": 11,
+      "title": "قرآنی ڈیکشنری",
+      "rate": 1260,
+      "quantity": 2,
+      "purchase_price": 2520,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "serial_no": 12,
+      "title": "بیان القرآن (4 جلد)",
+      "rate": 4000,
+      "quantity": 2,
+      "purchase_price": 8000,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "serial_no": 13,
+      "title": "بیان القرآن مختصر خاص",
+      "rate": 2250,
+      "quantity": 4,
+      "purchase_price": 9000,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "serial_no": 14,
+      "title": "لسان القرآن",
+      "rate": 2500,
+      "quantity": 1,
+      "purchase_price": 2500,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "serial_no": 15,
+      "title": "سیرت النبی اور ہماری زندگی",
+      "rate": 1500,
+      "quantity": 2,
+      "purchase_price": 3000,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "serial_no": 16,
+      "title": "منتخبات بیان القرآن",
+      "rate": 560,
+      "quantity": 1,
+      "purchase_price": 560,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 17,
+      "serial_no": 17,
+      "title": "تزکیہ نفس KHAS",
+      "rate": 570,
+      "quantity": 5,
+      "purchase_price": 2850,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 18,
+      "serial_no": 18,
+      "title": "خلاصہ مضامین قرآن (انجینئر نوید احمد صاحب)",
+      "rate": 528,
+      "quantity": 9,
+      "purchase_price": 4752,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 19,
+      "serial_no": 19,
+      "title": "منہج انقلاب نبوی ﷺ",
+      "rate": 300,
+      "quantity": 11,
+      "purchase_price": 3300,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "serial_no": 20,
+      "title": "منتخب نصاب برائے درس و تدریس حصہ 1",
+      "rate": 300,
+      "quantity": 12,
+      "purchase_price": 3600,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 21,
+      "serial_no": 21,
+      "title": "منتخب نصاب برائے درس و تدریس حصہ 2",
+      "rate": 248,
+      "quantity": 32,
+      "purchase_price": 7936,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "serial_no": 22,
+      "title": "منتخب نصاب برائے درس و تدریس حصہ 3",
+      "rate": 306,
+      "quantity": 49,
+      "purchase_price": 14994,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 23,
+      "serial_no": 23,
+      "title": "منتخب نصاب برائے درس و تدریس حصہ 4",
+      "rate": 324,
+      "quantity": 37,
+      "purchase_price": 11988,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 24,
+      "serial_no": 24,
+      "title": "منتخب نصاب برائے درس و تدریس حصہ 5",
+      "rate": 312,
+      "quantity": 2,
+      "purchase_price": 624,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 25,
+      "serial_no": 25,
+      "title": "منتخب نصاب برائے درس و تدریس حصہ 6",
+      "rate": 294,
+      "quantity": 24,
+      "purchase_price": 7056,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 26,
+      "serial_no": 26,
+      "title": "ترجمہ قرآن برائے درس و تدریس (نوید احمد) (۲)",
+      "rate": 918,
+      "quantity": 3,
+      "purchase_price": 2754,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 27,
+      "serial_no": 27,
+      "title": "ترجمہ قرآن برائے درس و تدریس (نوید احمد) (۳)",
+      "rate": 1152,
+      "quantity": 2,
+      "purchase_price": 2304,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 28,
+      "serial_no": 28,
+      "title": "ترجمہ قرآن برائے درس و تدریس (نوید احمد) (۴)",
+      "rate": 600,
+      "quantity": 2,
+      "purchase_price": 1200,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 29,
+      "serial_no": 29,
+      "title": "ترجمہ قرآن برائے درس و تدریس (نوید احمد) (۵)",
+      "rate": 600,
+      "quantity": 1,
+      "purchase_price": 600,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 30,
+      "serial_no": 30,
+      "title": "ترجمہ قرآن برائے درس و تدریس (نوید احمد) (۶)",
+      "rate": 912,
+      "quantity": 1,
+      "purchase_price": 912,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 31,
+      "serial_no": 31,
+      "title": "ترجمہ قرآن برائے درس و تدریس (نوید احمد) (۷)",
+      "rate": 1050,
+      "quantity": 1,
+      "purchase_price": 1050,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 32,
+      "serial_no": 32,
+      "title": "اربعین نبوی ﷺ (خاص مکمل سیٹ)",
+      "rate": 1080,
+      "quantity": 1,
+      "purchase_price": 1080,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 33,
+      "serial_no": 33,
+      "title": "اربعین نبوی ﷺ (عام مکمل سیٹ)",
+      "rate": 360,
+      "quantity": 1,
+      "purchase_price": 360,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 34,
+      "serial_no": 34,
+      "title": "اربعین نبوی ﷺ (عام جلد 2)",
+      "rate": 180,
+      "quantity": 3,
+      "purchase_price": 540,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 35,
+      "serial_no": 35,
+      "title": "مذہبی جماعتوں کا باہمی تعاون",
+      "rate": 12,
+      "quantity": 5,
+      "purchase_price": 60,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 36,
+      "serial_no": 36,
+      "title": "عزم تنظیم",
+      "rate": 18,
+      "quantity": 9,
+      "purchase_price": 162,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 37,
+      "serial_no": 37,
+      "title": "تنظیم اسلامی کا تاریخی پس منظر",
+      "rate": 12,
+      "quantity": 27,
+      "purchase_price": 324,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 38,
+      "serial_no": 38,
+      "title": "عظمت صیام و قیام",
+      "rate": 18,
+      "quantity": 68,
+      "purchase_price": 1224,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 39,
+      "serial_no": 39,
+      "title": "ایک اصلاحی تحریک",
+      "rate": 7,
+      "quantity": 59,
+      "purchase_price": 425,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 40,
+      "serial_no": 40,
+      "title": "جہاد بالقرآن",
+      "rate": 72,
+      "quantity": 54,
+      "purchase_price": 3888,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 41,
+      "serial_no": 41,
+      "title": "جہاد فی سبیل اللہ",
+      "rate": 108,
+      "quantity": 28,
+      "purchase_price": 3024,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 42,
+      "serial_no": 42,
+      "title": "تحفہ رمضان",
+      "rate": 18,
+      "quantity": 23,
+      "purchase_price": 414,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 43,
+      "serial_no": 43,
+      "title": "اربعین نبوی ﷺ مختصر",
+      "rate": 72,
+      "quantity": 18,
+      "purchase_price": 1296,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 44,
+      "serial_no": 44,
+      "title": "شہید مظلوم",
+      "rate": 18,
+      "quantity": 3,
+      "purchase_price": 54,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 45,
+      "serial_no": 45,
+      "title": "راہ نجات",
+      "rate": 18,
+      "quantity": 44,
+      "purchase_price": 792,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 46,
+      "serial_no": 46,
+      "title": "رسول انقلاب کا طریقہ انقلاب",
+      "rate": 18,
+      "quantity": 55,
+      "purchase_price": 990,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 47,
+      "serial_no": 47,
+      "title": "دعوت رجوع الی القرآن کا پس منظر",
+      "rate": 270,
+      "quantity": 5,
+      "purchase_price": 1350,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 48,
+      "serial_no": 48,
+      "title": "دعوت الی اللہ",
+      "rate": 24,
+      "quantity": 6,
+      "purchase_price": 144,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 49,
+      "serial_no": 49,
+      "title": "خواتین کی عظمت",
+      "rate": 60,
+      "quantity": 7,
+      "purchase_price": 420,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 50,
+      "serial_no": 50,
+      "title": "اسلام کی نشات ثانیہ",
+      "rate": 45,
+      "quantity": 46,
+      "purchase_price": 2070,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 51,
+      "serial_no": 51,
+      "title": "تزکیہ نفس",
+      "rate": 18,
+      "quantity": 5,
+      "purchase_price": 90,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 52,
+      "serial_no": 52,
+      "title": "مسئل عیسیٰ",
+      "rate": 18,
+      "quantity": 6,
+      "purchase_price": 108,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 53,
+      "serial_no": 53,
+      "title": "اسلام، ایمان اور احسان",
+      "rate": 30,
+      "quantity": 5,
+      "purchase_price": 150,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 54,
+      "serial_no": 54,
+      "title": "عظمتِ مصطفیٰ",
+      "rate": 18,
+      "quantity": 17,
+      "purchase_price": 306,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 55,
+      "serial_no": 55,
+      "title": "نبی اکرم ﷺ سے ہمارے تعلق کی بنیادیں",
+      "rate": 18,
+      "quantity": 12,
+      "purchase_price": 216,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 56,
+      "serial_no": 56,
+      "title": "دینِ اسلام کی انفرادی اور اجتماعی زندگی کے چھ گوشے",
+      "rate": 30,
+      "quantity": 2,
+      "purchase_price": 60,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 57,
+      "serial_no": 57,
+      "title": "تعارفِ قرآن",
+      "rate": 90,
+      "quantity": 3,
+      "purchase_price": 270,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 58,
+      "serial_no": 58,
+      "title": "حساب کم و بیش",
+      "rate": 60,
+      "quantity": 2,
+      "purchase_price": 120,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 59,
+      "serial_no": 59,
+      "title": "اسلام کا نظامِ حیات",
+      "rate": 330,
+      "quantity": 1,
+      "purchase_price": 330,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 60,
+      "serial_no": 60,
+      "title": "مسلمان خواتین کے دینی فرائض",
+      "rate": 45,
+      "quantity": 29,
+      "purchase_price": 1305,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 61,
+      "serial_no": 61,
+      "title": "نبی اکرم ﷺ کا مقصدِ بعثت",
+      "rate": 18,
+      "quantity": 7,
+      "purchase_price": 126,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 62,
+      "serial_no": 62,
+      "title": "حقیقتِ ایمان (عام)",
+      "rate": 72,
+      "quantity": 5,
+      "purchase_price": 360,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 63,
+      "serial_no": 63,
+      "title": "حقیقتِ ایمان (خاص)",
+      "rate": 360,
+      "quantity": 2,
+      "purchase_price": 720,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 64,
+      "serial_no": 64,
+      "title": "ختمِ نبوت کے دو مفہوم",
+      "rate": 15,
+      "quantity": 25,
+      "purchase_price": 375,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 65,
+      "serial_no": 65,
+      "title": "سانحہ کربلا",
+      "rate": 24,
+      "quantity": 12,
+      "purchase_price": 288,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 66,
+      "serial_no": 66,
+      "title": "رسولِ کامل",
+      "rate": 36,
+      "quantity": 21,
+      "purchase_price": 756,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 67,
+      "serial_no": 67,
+      "title": "برِصغیر پاک و ہند میں۔۔۔۔",
+      "rate": 42,
+      "quantity": 16,
+      "purchase_price": 672,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 68,
+      "serial_no": 68,
+      "title": "تحریکِ جماعتِ اسلامی",
+      "rate": 120,
+      "quantity": 2,
+      "purchase_price": 240,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 69,
+      "serial_no": 69,
+      "title": "ہم اور ہمارا گھر",
+      "rate": 12,
+      "quantity": 9,
+      "purchase_price": 108,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 70,
+      "serial_no": 70,
+      "title": "بدعت",
+      "rate": 18,
+      "quantity": 3,
+      "purchase_price": 54,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 71,
+      "serial_no": 71,
+      "title": "قرآن کی قوتِ تسخیر",
+      "rate": 24,
+      "quantity": 3,
+      "purchase_price": 72,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 72,
+      "serial_no": 72,
+      "title": "علامہ اقبال اور ہم",
+      "rate": 66,
+      "quantity": 1,
+      "purchase_price": 66,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 73,
+      "serial_no": 73,
+      "title": "اسلامی تصوف میں غیر اسلامی….",
+      "rate": 84,
+      "quantity": 7,
+      "purchase_price": 588,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 74,
+      "serial_no": 74,
+      "title": "رب ہمارا",
+      "rate": 12,
+      "quantity": 3,
+      "purchase_price": 36,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 75,
+      "serial_no": 75,
+      "title": "شمائلِ نبوی",
+      "rate": 30,
+      "quantity": 7,
+      "purchase_price": 210,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 76,
+      "serial_no": 76,
+      "title": "قرآن کا لائحہ عمل",
+      "rate": 24,
+      "quantity": 5,
+      "purchase_price": 120,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 77,
+      "serial_no": 77,
+      "title": "عظمتِ قرآن",
+      "rate": 12,
+      "quantity": 4,
+      "purchase_price": 48,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 78,
+      "serial_no": 78,
+      "title": "سود کی حرمت اور خباثتیں",
+      "rate": 48,
+      "quantity": 10,
+      "purchase_price": 480,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 79,
+      "serial_no": 79,
+      "title": "انسدادِ سود کا مقدمہ",
+      "rate": 30,
+      "quantity": 3,
+      "purchase_price": 90,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 80,
+      "serial_no": 80,
+      "title": "عید الاضحیٰ اور فلسفہ قربانی",
+      "rate": 48,
+      "quantity": 12,
+      "purchase_price": 576,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 81,
+      "serial_no": 81,
+      "title": "وحدت امت",
+      "rate": 24,
+      "quantity": 14,
+      "purchase_price": 336,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 82,
+      "serial_no": 82,
+      "title": "خطبہ جمعہ عربی متن کا ترجمہ",
+      "rate": 24,
+      "quantity": 4,
+      "purchase_price": 96,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 83,
+      "serial_no": 83,
+      "title": "قصص النبیین",
+      "rate": 0,
+      "quantity": 5,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 84,
+      "serial_no": 84,
+      "title": "ابتدائی نصاب",
+      "rate": 0,
+      "quantity": 2,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 85,
+      "serial_no": 85,
+      "title": "رحماء بینہم",
+      "rate": 36,
+      "quantity": 2,
+      "purchase_price": 72,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 86,
+      "serial_no": 86,
+      "title": "داڑھی کیوں؟",
+      "rate": 12,
+      "quantity": 3,
+      "purchase_price": 36,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 87,
+      "serial_no": 87,
+      "title": "علامہ اقبال اور نظریہ پاکستان",
+      "rate": 0,
+      "quantity": 7,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 88,
+      "serial_no": 88,
+      "title": "ایجاد و ابداع عالم",
+      "rate": 24,
+      "quantity": 5,
+      "purchase_price": 120,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 89,
+      "serial_no": 89,
+      "title": "قرآن اور امن عالم",
+      "rate": 7,
+      "quantity": 16,
+      "purchase_price": 115,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 90,
+      "serial_no": 90,
+      "title": "اسلام میں عورت کا مقام",
+      "rate": 48,
+      "quantity": 7,
+      "purchase_price": 336,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 91,
+      "serial_no": 91,
+      "title": "معراج النبیؐ",
+      "rate": 15,
+      "quantity": 12,
+      "purchase_price": 180,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 92,
+      "serial_no": 92,
+      "title": "عیسائیت اور اسلام",
+      "rate": 24,
+      "quantity": 2,
+      "purchase_price": 48,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 93,
+      "serial_no": 93,
+      "title": "مسلمانوں پر قرآن مجید کے حقوق",
+      "rate": 45,
+      "quantity": 83,
+      "purchase_price": 3735,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 94,
+      "serial_no": 94,
+      "title": "اجتماعیت کی اہمیت اور اساس",
+      "rate": 0,
+      "quantity": 70,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 95,
+      "serial_no": 95,
+      "title": "غلبہ دین کی جدوجہد",
+      "rate": 0,
+      "quantity": 39,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 96,
+      "serial_no": 96,
+      "title": "تنظیم اسلامی کی دعوت",
+      "rate": 0,
+      "quantity": 29,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 97,
+      "serial_no": 97,
+      "title": "عظمت صوم",
+      "rate": 0,
+      "quantity": 3,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 98,
+      "serial_no": 98,
+      "title": "اسلام اور پاکستان",
+      "rate": 0,
+      "quantity": 3,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 99,
+      "serial_no": 99,
+      "title": "اسلام اور پاکستان کا مستقبل",
+      "rate": 36,
+      "quantity": 5,
+      "purchase_price": 180,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 100,
+      "serial_no": 100,
+      "title": "اسلامی نظم جماعت میں بیعت کی اہمیت",
+      "rate": 0,
+      "quantity": 7,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 101,
+      "serial_no": 101,
+      "title": "دین فرائض کا جامع تصور",
+      "rate": 36,
+      "quantity": 85,
+      "purchase_price": 3060,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 102,
+      "serial_no": 102,
+      "title": "میرا گھر",
+      "rate": 0,
+      "quantity": 2,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 103,
+      "serial_no": 103,
+      "title": "ترک رذائل",
+      "rate": 0,
+      "quantity": 1,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 104,
+      "serial_no": 104,
+      "title": "توبہ کی عظمت اور تاثیر",
+      "rate": 24,
+      "quantity": 2,
+      "purchase_price": 48,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 105,
+      "serial_no": 105,
+      "title": "مروجہ تصوف",
+      "rate": 0,
+      "quantity": 4,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 106,
+      "serial_no": 106,
+      "title": "تعارف تنظیم اسلامی",
+      "rate": 0,
+      "quantity": 3,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 107,
+      "serial_no": 107,
+      "title": "قرآن حکیم اور ہماری ذمہ داری",
+      "rate": 0,
+      "quantity": 2,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 108,
+      "serial_no": 108,
+      "title": "سچا امتی کون؟",
+      "rate": 0,
+      "quantity": 2,
+      "purchase_price": 0,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 109,
+      "serial_no": 109,
+      "title": "اسلام کا معاشی نظام",
+      "rate": 72,
+      "quantity": 1,
+      "purchase_price": 72,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 110,
+      "serial_no": 110,
+      "title": "خلافت کی حقیقت",
+      "rate": 84,
+      "quantity": 2,
+      "purchase_price": 168,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 111,
+      "serial_no": 111,
+      "title": "خطباتِ سیرت",
+      "rate": 360,
+      "quantity": 2,
+      "purchase_price": 720,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 112,
+      "serial_no": 112,
+      "title": "حزب اللہ کے اوصاف",
+      "rate": 90,
+      "quantity": 2,
+      "purchase_price": 180,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": 113,
+      "serial_no": 113,
+      "title": "ڈاکٹر اسرار احمدؒ اور تنظیم",
+      "rate": 120,
+      "quantity": 3,
+      "purchase_price": 360,
+      "stock_entry_id": 1,
+      "created_at": "2026-06-15T00:00:00.000Z"
+    }
+  ],
+  "nextEntryId": 2,
+  "nextBookId": 114
+}
